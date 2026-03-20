@@ -1,0 +1,4 @@
+driver:
+  kind: modern_ebpf
+
+tty: true
