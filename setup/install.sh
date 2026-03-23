@@ -17,7 +17,7 @@ else
   limactl start --name=falco template://k3s --cpus=4 --memory=6 --tty=false
 fi
 
-KC="--kubeconfig ~/.lima/falco/copied-from-guest/kubeconfig.yaml"
+KC="--kubeconfig ${HOME}/.lima/falco/copied-from-guest/kubeconfig.yaml"
 
 echo "==> Waiting for k3s node to be ready..."
 kubectl $KC wait --for=condition=Ready node --all --timeout=120s

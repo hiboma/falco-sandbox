@@ -1,4 +1,4 @@
-KC := --kubeconfig ~/.lima/falco/copied-from-guest/kubeconfig.yaml
+KC := --kubeconfig $(HOME)/.lima/falco/copied-from-guest/kubeconfig.yaml
 
 .PHONY: setup teardown status logs
 

@@ -6,11 +6,11 @@ macOS (Apple Silicon) で Falco OSS をローカル検証するためのサン�
 
 ```
 falco-sandbox/
-├── CLAUDE.md                          # CC 操作ルール
+├── CLAUDE.md                          # Claude Code 操作ルール
 ├── README.md                          # このファイル
 ├── Makefile                           # sandbox 構築・破棄の自動化
-├── .claude/skills/
-│   └── sandbox-setup.md               # CC による自動構築スキル
+├── .claude/
+│   └── skills/sandbox-setup.md         # Claude Code による自動構築スキル
 ├── setup/
 │   ├── README.md                      # 構築手順の詳細
 │   ├── install.sh                     # 一括セットアップスクリプト
@@ -23,7 +23,8 @@ falco-sandbox/
 │   └── troubleshooting.md             # トラブルシューティング (minikube 非対応の経緯等)
 ├── experiments/
 │   ├── _template/                     # 実験ディレクトリのテンプレート
-│   └── falcosidekick-with-fake-siem/  # falcosidekick + fake-siem 連携実験
+│   ├── falcosidekick-with-fake-siem/  # falcosidekick + fake-siem 連携実験
+│   └── execve-stress-test/            # eBPF リングバッファ負荷試験
 └── research/
     └── falcosidekick-queuing.md       # falcosidekick のキューイング調査
 ```
@@ -50,6 +51,7 @@ make setup
 | 実験 | 説明 |
 |---|---|
 | [falcosidekick-with-fake-siem](experiments/falcosidekick-with-fake-siem/) | falcosidekick + webhook + fake-siem 連携 |
+| [execve-stress-test](experiments/execve-stress-test/) | eBPF リングバッファ負荷試験 |
 
 ## 調査
 
@@ -67,3 +69,7 @@ make setup
 | Falco | 0.43.0 |
 | カーネル | 6.8.0-63-generic (Ubuntu) |
 | ドライバー | modern_ebpf |
+
+## ライセンス
+
+[MIT License](LICENSE)

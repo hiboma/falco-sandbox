@@ -114,7 +114,7 @@ minikube のカーネルは Falco が必要とする tracepoint / BTF インタ�
 - `limactl start --name=falco template://k3s --cpus=4 --memory=6`
 - VM ドライバー: vz (Apple Virtualization Framework)
 - カーネル: Ubuntu 6.8.0-63-generic (標準カーネル)
-- `export KUBECONFIG="~/.lima/falco/copied-from-guest/kubeconfig.yaml"`
+- `export KUBECONFIG="$HOME/.lima/falco/copied-from-guest/kubeconfig.yaml"`
 - `helm install falco falcosecurity/falco --namespace falco --create-namespace --set driver.kind=modern_ebpf --set tty=true`
 - 結果: **成功** (Pod 2/2 Running)
 - Modern eBPF プローブが正常にロードされた
