@@ -12,7 +12,7 @@ minikube のカスタムカーネル (6.6.95) は Falco が必要とするイン
 
 Lima は標準の Ubuntu カーネルを使用するため、これらの問題は発生しません。
 
-詳細な試行記録は [try.md](../try.md) を参照してください。
+詳細な試行記録は [minikube-trial-record.md](./minikube-trial-record.md) を参照してください。
 
 ## minikube の QEMU builtin network が不安定
 
